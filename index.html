@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IMG → ASCII</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <section class="panel">
+        <header class="controls">
+          <label class="btn" for="file">
+            📷 Upload image
+          </label>
+          <input id="file" type="file" accept="image/*" />
+          <button id="copy" class="btn" type="button">⧉ Copier</button>
+          <button id="download" class="btn" type="button">📁 Télécharger</button>
+          <div class="pill">
+            <label for="chars">Caractères</label>
+            <input id="chars" type="text" value=" .,:;i1tfLCG08@" />
+          </div>
+          <div class="pill">
+            <label for="invert">Inverser</label>
+            <input id="invert" type="checkbox" />
+          </div>
+        </header>
+        <div class="wrap">
+            <pre id="out"></pre>
+        </div>
+      </section>
+  <canvas id="cv"></canvas>
+  <canvas id="outputCanvas" style="display:none;"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
